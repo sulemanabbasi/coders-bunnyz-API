@@ -1,0 +1,3 @@
+@CoderBunny_API1_HostAddress = http://localhost:5205 
+GET {{CoderBunny_API1_HostAddress}}/weatherforecast/ 
+Accept: application/json
